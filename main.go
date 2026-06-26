@@ -11,7 +11,7 @@ func main() {
 	app := fiber.New()
 
 	app.Use(cors.New(cors.Config{
-    AllowOrigins:     "https://app-interseguro-frontend.vercel.app/",
+    AllowOrigins:     "https://app-interseguro-frontend.vercel.app",
     AllowCredentials: true,
     AllowMethods:     "GET,POST,PUT,PATCH,DELETE,OPTIONS",
     AllowHeaders:     "Origin, Content-Type, Accept, Authorization",
